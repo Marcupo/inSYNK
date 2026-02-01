@@ -1,0 +1,89 @@
+{
+  "name": "insynk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Marco Vlajkovic",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite-react-ssg build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "update-data": "node update-data.js",
+    "format": "prettier --write \"**/*.{ts,tsx,css,md,mdx,json}\"",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:e2e": "playwright test",
+    "test:coverage": "vitest run --coverage",
+    "test:all": "npm i && npm run typecheck && npm run lint && vitest run && npm run test:e2e && npm run build"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "dependencies": {
+    "i18next": "^25.6.3",
+    "i18next-browser-languagedetector": "^8.2.0",
+    "i18next-resources-to-backend": "^1.2.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-i18next": "^16.3.5",
+    "react-icons": "^5.5.0",
+    "react-lite-youtube-embed": "^3.3.2",
+    "react-router-dom": "^6.30.2"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@eslint/compat": "^2.0.0",
+    "@eslint/js": "^9.39.1",
+    "@playwright/test": "^1.57.0",
+    "@tailwindcss/vite": "^4.1.17",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "@vitest/coverage-v8": "^4.0.14",
+    "@vitest/ui": "^4.0.14",
+    "babel-plugin-react-compiler": "^19.1.0-rc.1-rc-af1b7da-20250421",
+    "baseline-browser-mapping": "^2.8.31",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-compiler": "^19.1.0-rc.2",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "eslint-plugin-testing-library": "^7.13.5",
+    "globals": "^16.5.0",
+    "jsdom": "^27.2.0",
+    "prettier": "3.7.0",
+    "sharp": "^0.34.5",
+    "slugify": "^1.6.6",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.48.0",
+    "vite": "^7.2.4",
+    "vite-plugin-pwa": "^1.1.0",
+    "vite-plugin-sitemap": "^0.8.2",
+    "vite-react-ssg": "^0.8.9",
+    "vitest": "^4.0.14"
+  },
+  "overrides": {
+    "react": "$react",
+    "react-dom": "$react-dom",
+    "eslint-plugin-react-hooks": {
+      "eslint": "$eslint"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/src/styles/index.css" as="style" />
+    <link rel="stylesheet" href="/src/styles/index.css" />
+    <script>
+      const pref = localStorage.getItem("theme");
+      const system = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const isDark = pref === "dark" || (!pref && system);
+      if (isDark) {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
+    <meta name="theme-color" content="#D7264D" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

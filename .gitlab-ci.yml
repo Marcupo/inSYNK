@@ -1,0 +1,65 @@
+stages:
+  - test
+  - build
+  - deploy
+
+default:
+  image: node:20
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .npm/
+  before_script:
+    - npm config set cache .npm --global
+    - npm ci --no-audit --no-fund
+
+lint_typecheck:
+  stage: test
+  script:
+    - npm run typecheck
+    - npm run lint
+
+unit_tests:
+  stage: test
+  script:
+    - npm run test
+
+e2e_tests:
+  stage: test
+  image: mcr.microsoft.com/playwright:v1.50.1-jammy
+  script:
+    - npm ci
+    - npx playwright install --with-deps
+    - npm run test:e2e
+  artifacts:
+    when: always
+    paths:
+      - playwright-report/
+    expire_in: 1 week
+
+build:
+  stage: build
+  script:
+    - npm run build
+  needs:
+    - job: lint_typecheck
+    - job: unit_tests
+    - job: e2e_tests
+
+deploy:
+  stage: deploy
+  image: kroniak/ssh-client
+  before_script:
+    - chmod 400 $SSH_KEY
+  script:
+    - ssh -o StrictHostKeyChecking=no -i $SSH_KEY $USER@$HOST_IP '
+      set -euo pipefail &&
+      export PATH=/usr/local/nvm/versions/node/v22.19.0/bin:$PATH &&
+      cd /home/data/sites/insynk &&
+      git pull &&
+      npm i &&
+      npm run build'
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"

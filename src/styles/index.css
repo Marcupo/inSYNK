@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Variante sombre activée par la classe .dark sur l'élément racine */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Schéma de couleurs système */
+html {
+  color-scheme: light;
+}
+.dark {
+  color-scheme: dark;
+}
+
+/* Jetons de thème Tailwind v4 */
+@theme {
+  --color-primary: #d7264d;
+  --color-primary-dark: #fc1840;
+  --color-primary-alt: #c01d42;
+  --color-primary-alt2: #fe4e61;
+}
+
+/* Styles de base */
+@layer base {
+  html {
+    @apply bg-white text-gray-900 transition-colors duration-300 ease-in-out;
+  }
+  html.dark {
+    @apply bg-gray-900 text-gray-100;
+  }
+}

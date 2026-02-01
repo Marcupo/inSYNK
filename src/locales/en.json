@@ -1,0 +1,191 @@
+{
+  "nav": {
+    "logoAlt": "inSYNK K-POP dance crew logo, Geneva",
+    "accueil": "Home",
+    "apropos": "About us",
+    "evenements": "Events",
+    "contact": "Contact",
+    "toggleTheme": "Toggle theme",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "switcher": {
+    "fr": "FR",
+    "en": "EN",
+    "switchToFr": "Switch language to French",
+    "switchToEn": "Switch language to English"
+  },
+  "seo": {
+    "homeTitle": "inSYNK | K-POP Dance Crew in Geneva, Switzerland",
+    "membersTitle": "inSYNK Members | K-POP Dancers in Geneva",
+    "eventsTitle": "inSYNK Schedule | K-POP Shows in Switzerland",
+    "contactTitle": "Book inSYNK | Hire a K-POP Show in Switzerland",
+    "homeDescription": "inSYNK is a K-POP dance crew based in Geneva. High-energy performances for festivals, conventions and events across Switzerland. Booking, videos, news.",
+    "membersDescription": "Meet inSYNK's members in Geneva: profiles, photos, social links and K-POP specialties. Want to dance? Join the crew.",
+    "eventsDescription": "Our K-POP shows: festivals, conventions and appearances in Geneva, Lausanne and across Switzerland. Check inSYNK's schedule.",
+    "contactDescription": "Contact inSYNK to book a K-POP show in Geneva, Lausanne or anywhere in Switzerland (and nearby France): festivals, conventions, activations, workshops.",
+    "notFoundTitle": "404 - Page Not Found | inSYNK",
+    "notFoundDescription": "This page doesn't exist. Head home to discover inSYNK, our K-POP crew in Geneva, videos and upcoming events."
+  },
+  "home": {
+    "heroTitle": "K-POP Dance Group in Geneva",
+    "heroSubtitle": "inSYNK is a Geneva, Switzerland-based dance group covering K-POP and other styles. Driven by passion and energy, the group stands out with varied, dynamic performances, exploring every concept on stage and on video.",
+    "bookingButton": "Book inSYNK",
+    "heroImageAlt": "The 11 members of inSYNK celebrating their win with the Best Swiss Crew trophy, Geneva-based K-POP dance group",
+    "introH1": "inSYNK : Geneva's Premier K-POP Dance Crew",
+    "introH2": "Welcome to the official website of inSYNK, a Geneva-based K-POP dance crew.",
+    "introParagraph1": "Since 2023, we've shared our passion for dance through choreography covers, mainly K-POP, but also other styles.",
+    "introParagraph2": "We publish our performances on YouTube and social media, and we also perform live on stage.",
+    "introParagraph3": "inSYNK has performed at numerous events: conventions (Japan Impact, Zurich Pop Con & Game Show, Fantasy Basel), private celebrations (Geneva Vietnamese New Year), and shows across Switzerland and nearby France (Japan Pop Show in Chambéry).",
+    "aboutTitle": "Our team: passion and diversity",
+    "aboutDescription": "inSYNK is a collective of dedicated artists united by their love for K-POP dance. Every member brings unique energy and style to the stage.",
+    "strengthsTitle": "What makes us unique",
+    "strengths": {
+      "0": {
+        "icon": "🎯",
+        "title": "Harmony & Precision",
+        "desc": "We put a premium on precise movements to stay true to the original choreographies, delivering eye-pleasing synchronization on stage and on YouTube."
+      },
+      "1": {
+        "icon": "🎥",
+        "title": "K-POP In Public videos",
+        "desc": "Videos filmed in Geneva, sharing our passion for K-POP with fans worldwide."
+      },
+      "2": {
+        "icon": "📅",
+        "title": "Active & Engaged",
+        "desc": "We post content regularly and actively take part in events, competitions and performances to share our passion."
+      },
+      "3": {
+        "icon": "🎨",
+        "title": "Variety & Creativity",
+        "desc": "We explore a wide range of styles (K-POP, J-POP, pop) and concepts (cute, sexy, badass, elegant and sophisticated). We also create original mixes and custom choreography sections, adding our signature to every performance."
+      }
+    },
+    "videoTitle": "Performance Highlight",
+    "recentPostTitle": "Latest posts"
+  },
+  "members": {
+    "title": "Our members 💗",
+    "intro": "Discover the passionate dancers that make up inSYNK. Every member adds their own style and energy to the crew.",
+    "sectionTitle": "Member list",
+    "spiritTitle": "One united group 💫",
+    "spiritText": "As K-POP fans, we created this crew out of passion for the culture. We love dancing with precision and giving our best at every rehearsal and performance.",
+    "alt": "Portrait of {{name}}, inSYNK K-POP member Geneva"
+  },
+  "events": {
+    "title": "K-POP Events: Shows, Festivals & Performances in Switzerland and Beyond",
+    "intro": "Find all our K-POP performances: festivals, public shows, private events and showcases, past and upcoming, anywhere in Switzerland and beyond.",
+    "upcoming": "Upcoming events",
+    "past": "Past events",
+    "none": "No upcoming events. Subscribe for updates!",
+    "nonePast": "No past events available.",
+    "badge": {
+      "upcoming": "Upcoming",
+      "past": "Past"
+    },
+    "moreInfo": "More info →",
+    "moreInfoAria": "Details for {{title}}",
+    "readMore": "Read more",
+    "readLess": "Show less",
+    "expandDescriptionAria": "Expand full description for {{title}}",
+    "collapseDescriptionAria": "Collapse description for {{title}}",
+    "addToCalendar": "Add to calendar",
+    "googleCalendar": "Google Calendar",
+    "icalOutlook": "iCal / Outlook",
+    "addToGoogleCalendar": "Add to Google Calendar",
+    "downloadIcs": "Download iCal file",
+    "addedFrom": "Added from insynk.ch",
+    "type": {
+      "performance": "Show / Performance",
+      "competition": "Competition",
+      "festival": "Festival",
+      "rpd": "Random Play Dance",
+      "showcase": "Showcase",
+      "collab": "Collaboration",
+      "jury": "Jury"
+    },
+    "imageAlt": "Poster or event visual: {{title}}",
+    "bookNow": "Book inSYNK for your event",
+    "sortNewest": "Date: newest first",
+    "sortOldest": "Date: oldest first",
+    "sortClosest": "Date: closest",
+    "sortFarthest": "Date: farthest",
+    "sortUpcomingLabel": "Sort upcoming events by date",
+    "sortPastLabel": "Sort past events by date"
+  },
+  "contact": {
+    "title": "Contact",
+    "desc": "Hosting an event in Switzerland or nearby France? Contact inSYNK for K-POP dance performances or workshops",
+    "formTitle": "Send us a message",
+    "bookingTitle": "Book inSYNK for your event",
+    "bookingSubtitle": "Shows, workshops, videos, entertainment… tailored in Switzerland & France.",
+    "servicesIntro": "Our services adapt to your needs: stage, format, vibe, length, public/private/associative events.",
+    "servicesTitle": "Available services",
+    "services": {
+      "show": "Showcase / Stage performance",
+      "rpd": "Random play dance",
+      "animation": "Convention entertainment",
+      "festival": "Festival participation",
+      "comp": "Competition",
+      "collab": "Video or artistic collaboration",
+      "stage": "K-POP workshop / masterclass"
+    },
+    "descriptions": {
+      "show": "Stage performance for festivals, corporate, or gala events.",
+      "rpd": "Participatory random play dance for the audience.",
+      "animation": "Entertainment, live presence or demo at pop culture events.",
+      "festival": "Show or demo at cultural festivals.",
+      "comp": "Competition participation or jury performance.",
+      "collab": "Content creation, video, photo, social media collab."
+    },
+    "meta": {
+      "title": "Practical info",
+      "location": "inSYNK performs in Switzerland, nearby France and internationally upon request.",
+      "privacy": "Your data is never shared. inSYNK respects your privacy.",
+      "delay": "We typically reply within 24-48h (excluding weekends)."
+    },
+    "heroImageAlt": "inSYNK live performance background"
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending...",
+    "success": "Your message was sent!",
+    "error": "Error, please try again.",
+    "networkError": "Network error. Please check your connection.",
+    "invalidEmail": "Please enter a valid email address.",
+    "messageTooShort": "Your message must be at least 10 characters long.",
+    "requiredField": "This field is required.",
+    "requiredFieldA11y": "Required field",
+    "validationError": "Please fix the highlighted fields before submitting."
+  },
+  "notFound": {
+    "message": "Page not found (404)",
+    "subtext": "That page doesn't exist, but the K-POP stage is always open! Return to home.",
+    "homeButton": "Back to home",
+    "followUs": "Follow our socials"
+  },
+  "footer": {
+    "tagline": "inSYNK is a Geneva-based K-POP dance crew performing across Switzerland.",
+    "follow": "Follow us",
+    "socialText": "See our latest videos, covers and updates",
+    "navigation": "Navigation",
+    "rights": "All rights reserved."
+  },
+  "jsonld": {
+    "description": "K-POP dance group based in Geneva. Swiss champions, dance covers and choreography performances for events across Switzerland and France."
+  },
+  "aria": {
+    "headerDesktop": "Main menu",
+    "headerMobile": "Mobile menu",
+    "footerNav": "Footer links"
+  },
+  "common": {
+    "skipToMain": "Skip to main content"
+  }
+}

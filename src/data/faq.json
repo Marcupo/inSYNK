@@ -1,0 +1,30 @@
+{
+  "fr": [
+    {
+      "question": "Proposez-vous des prestations en dehors de Genève ?",
+      "answer": "Oui ! Nous nous déplaçons dans toute la Suisse (Bâle, Zurich, Lausanne…) et même jusqu'à la France voisine, par exemple à Chambéry."
+    },
+    {
+      "question": "Quel est le format type d'une prestation ?",
+      "answer": "Selon l'événement et le type de prestation, nos shows durent généralement de 5 à 20 minutes."
+    },
+    {
+      "question": "Est-ce que vos prestations sont payantes ?",
+      "answer": "Oui, nos prestations peuvent être facturées. Le tarif varie selon la prestation, le lieu et la durée. Contactez-nous pour un devis."
+    }
+  ],
+  "en": [
+    {
+      "question": "Do you perform outside Geneva?",
+      "answer": "Yes! We travel across Switzerland (Basel, Zurich, Lausanne, etc.) and to nearby France, for example Chambéry."
+    },
+    {
+      "question": "What is the typical show format?",
+      "answer": "Depending on the event and booking, our shows usually run about 5–20 minutes."
+    },
+    {
+      "question": "Are your performances paid?",
+      "answer": "Yes, performances are paid. Pricing depends on the type of show, location and duration. Contact us for a quote."
+    }
+  ]
+}

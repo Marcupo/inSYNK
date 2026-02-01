@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "logoAlt": "Logo inSYNK, groupe de danse K-POP Genève",
+    "accueil": "Accueil",
+    "apropos": "À propos de nous",
+    "evenements": "Événements",
+    "contact": "Contact",
+    "toggleTheme": "Changer le thème",
+    "lightMode": "Mode clair",
+    "darkMode": "Mode sombre",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "switcher": {
+    "fr": "FR",
+    "en": "EN",
+    "switchToFr": "Changer la langue en français",
+    "switchToEn": "Changer la langue en anglais"
+  },
+  "seo": {
+    "homeTitle": "inSYNK - Groupe de danse K-POP à Genève | Shows Suisse",
+    "membersTitle": "Membres d'inSYNK | Crew K-POP à Genève",
+    "eventsTitle": "Agenda inSYNK | Événements & shows K-POP en Suisse",
+    "contactTitle": "Booking inSYNK | Réserver un show K-POP en Suisse",
+    "homeDescription": "inSYNK, groupe de danse K-POP à Genève. Performances pour festivals, conventions et événements en Suisse. Booking, vidéos, actualités – rejoignez le crew !",
+    "membersDescription": "Découvrez les membres d'inSYNK à Genève : profils, photos, réseaux sociaux et spécialités K-POP. Vous dansez ? Rejoignez le crew.",
+    "eventsDescription": "Tous nos shows K-POP : festivals, conventions et animations à Genève, Lausanne et partout en Suisse. Consultez l'agenda inSYNK.",
+    "contactDescription": "Contactez inSYNK pour réserver un show K-POP à Genève, Lausanne et en Suisse (et France voisine) : festivals, animations, conventions, ateliers.",
+    "notFoundTitle": "404 - Page introuvable | inSYNK",
+    "notFoundDescription": "Cette page n'existe pas. Retour à l'accueil pour découvrir inSYNK, notre crew K-POP à Genève, nos vidéos et prochains événements."
+  },
+  "home": {
+    "heroTitle": "Groupe de danse K-POP à Genève",
+    "heroSubtitle": "inSYNK est un groupe de danse couvrant la K-POP et d'autres styles, originaire de Genève, en Suisse. Porté par la passion et l'énergie, le groupe se distingue par ses performances variées et dynamiques, explorant tous les concepts, sur scène comme en vidéo.",
+    "bookingButton": "Réserver inSYNK",
+    "heroImageAlt": "Les 11 membres d'inSYNK célébrant leur victoire avec le trophée Best Swiss Crew, groupe de danse K-POP à Genève",
+    "introH1": "inSYNK : Crew K-POP de référence à Genève",
+    "introH2": "Bienvenue sur le site officiel d'inSYNK, groupe de danse K-POP basé à Genève.",
+    "introParagraph1": "Depuis 2023, nous partageons notre passion pour la danse à travers des covers chorégraphiques, principalement de K-POP, mais aussi d'autres styles.",
+    "introParagraph2": "Nous diffusons nos performances sur notre chaîne YouTube et nos réseaux, et nous nous produisons également en live sur scène.",
+    "introParagraph3": "inSYNK s'est produit lors de nombreux événements : conventions (Japan Impact, Zurich Pop Con & Game Show, Fantasy Basel), célébrations privées (Nouvel An vietnamien de Genève) et shows en Suisse et en France voisine (Japan Pop Show à Chambéry).",
+    "aboutTitle": "Notre équipe : passion et diversité",
+    "aboutDescription": "inSYNK, c'est l'alliance d'artistes synchronisées partageant le même amour de la danse et de la K-POP. Chaque membre apporte énergie, style et créativité.",
+    "strengthsTitle": "Ce qui nous distingue",
+    "strengths": {
+      "0": {
+        "icon": "🎯",
+        "title": "Harmonie et précision",
+        "desc": "Nous mettons un point d'honneur à la précision de nos mouvements pour rester au plus proche des chorégraphies originales, tout en assurant une synchronisation qui ravit les yeux, sur scène comme sur YouTube."
+      },
+      "1": {
+        "icon": "🎥",
+        "title": "Vidéos K-POP en public",
+        "desc": "Des vidéos filmées à Genève, partageant notre passion pour la K-POP avec les fans du monde entier."
+      },
+      "2": {
+        "icon": "📅",
+        "title": "Actifs et engagés",
+        "desc": "Nous publions régulièrement du contenu et participons activement à des événements, concours et performances pour faire découvrir notre passion."
+      },
+      "3": {
+        "icon": "🎨",
+        "title": "Variété et créativité",
+        "desc": "Nous explorons une grande variété de styles (K-pop, J-pop, pop) et de concepts (cute, sexy, badass, élégant et sophistiqué). Nous aimons aussi créer des mixes originaux et développer nos propres passages de chorégraphie, ajoutant notre touche personnelle à chaque performance."
+      }
+    },
+    "videoTitle": "Extrait de performance",
+    "recentPostTitle": "Nos derniers postes"
+  },
+  "members": {
+    "title": "Nos membres 💗",
+    "intro": "Découvrez les artistes et danseuses passionnées qui composent le crew inSYNK. Chaque membre contribue à l'énergie du groupe, avec son propre style et sa touche unique.",
+    "sectionTitle": "Liste des membres",
+    "spiritTitle": "Un groupe uni 💫",
+    "spiritText": "Fans de K-pop, nous avons créé ce groupe par passion pour cette culture. Nous aimons danser avec précision et donner le meilleur de nous-mêmes à chaque répétition et représentation",
+    "alt": "Portrait de {{name}}, membre inSYNK K-POP Genève"
+  },
+  "events": {
+    "title": "Événements K-POP : shows, festivals et performances en Suisse et au-delà",
+    "intro": "Retrouvez toutes nos performances K-POP : festivals, shows publics, événements privés et showcases, passés et à venir, partout en Suisse et au-delà.",
+    "upcoming": "Événements à venir",
+    "past": "Événements passés",
+    "none": "Aucun événement à venir. Abonnez-vous pour rester informé !",
+    "nonePast": "Aucun événement passé disponible.",
+    "badge": {
+      "upcoming": "À venir",
+      "past": "Passé"
+    },
+    "moreInfo": "Plus d'infos →",
+    "moreInfoAria": "Détails sur {{title}}",
+    "type": {
+      "performance": "Show / Performance",
+      "competition": "Compétition",
+      "festival": "Festival",
+      "rpd": "Random Play Dance",
+      "showcase": "Showcase",
+      "comp": "Compétition",
+      "collab": "Collaboration",
+      "jury": "Jury"
+    },
+    "imageAlt": "Affiche ou visuel de l'événement : {{title}}",
+    "bookNow": "Réservez inSYNK pour votre événement",
+    "sortNewest": "Date : le plus récent",
+    "sortOldest": "Date : le plus ancien",
+    "sortClosest": "Date : plus proche",
+    "sortFarthest": "Date : plus lointain",
+    "sortUpcomingLabel": "Trier les événements à venir par date",
+    "sortPastLabel": "Trier les événements passés par date",
+    "readMore": "Lire la suite",
+    "readLess": "Réduire",
+    "expandDescriptionAria": "Afficher toute la description de {{title}}",
+    "collapseDescriptionAria": "Réduire la description de {{title}}",
+    "addToCalendar": "Ajouter au calendrier",
+    "googleCalendar": "Google Calendar",
+    "icalOutlook": "iCal / Outlook",
+    "addToGoogleCalendar": "Ajouter à Google Calendar",
+    "downloadIcs": "Télécharger le fichier iCal",
+    "addedFrom": "Rajouté depuis insynk.ch"
+  },
+  "contact": {
+    "title": "Contact",
+    "desc": "Vous organisez un événement en Suisse ou en France voisine ? Contactez inSYNK pour des prestations de danse K-POP ou des workshops",
+    "formTitle": "Écrivez-nous",
+    "bookingTitle": "Réserver inSYNK pour votre évènement",
+    "bookingSubtitle": "Shows, animations, ateliers, vidéos… sur-mesure partout en Suisse.",
+    "servicesIntro": "Nos prestations sont adaptables selon vos besoins : scène, format, ambiance, durée, type d'événement (public, privé, associatif…).",
+    "servicesTitle": "Prestations proposées",
+    "services": {
+      "show": "Showcase / Performance scénique",
+      "rpd": "Random play dance (animation participative)",
+      "animation": "Animation de convention",
+      "festival": "Participation à un festival",
+      "comp": "Compétition",
+      "collab": "Collaboration vidéo ou artistique",
+      "stage": "Atelier / stage découverte K-POP"
+    },
+    "descriptions": {
+      "show": "Performance sur scène pour festivals, entreprises, galas.",
+      "rpd": "Animation participative, danse K-POP avec le public (random).",
+      "animation": "Animation, présence ou démo lors d'un événement pop culture.",
+      "festival": "Show ou démo lors de festivals culturels.",
+      "comp": "Participation à des compétitions ou en tant que jury.",
+      "collab": "Création de contenu, collaboration vidéo, photoshoot, réseaux."
+    },
+    "meta": {
+      "title": "Infos pratiques",
+      "location": "inSYNK intervient en Suisse, en France voisine et à l'international sur demande.",
+      "privacy": "Vos données ne sont jamais partagées. inSYNK respecte votre confidentialité.",
+      "delay": "Nous répondons sous 24-48h (hors week-ends)."
+    },
+    "heroImageAlt": "Arrière-plan de performance live inSYNK"
+  },
+  "form": {
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "send": "Envoyer",
+    "sending": "Envoi en cours...",
+    "success": "Votre message a bien été envoyé !",
+    "error": "Erreur, veuillez réessayer.",
+    "networkError": "Erreur réseau. Veuillez vérifier votre connexion.",
+    "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
+    "messageTooShort": "Votre message doit contenir au moins 10 caractères.",
+    "requiredField": "Ce champ est obligatoire.",
+    "requiredFieldA11y": "Champ obligatoire",
+    "validationError": "Veuillez corriger les champs indiqués en rouge."
+  },
+  "notFound": {
+    "message": "Page introuvable (404)",
+    "subtext": "Ce chemin n'existe pas, mais la scène K-POP vous attend toujours ailleurs ! Revenez à l'accueil.",
+    "homeButton": "Retour à l'accueil",
+    "followUs": "Suivez nos réseaux"
+  },
+  "footer": {
+    "tagline": "inSYNK est un crew de danse K-POP basé à Genève, actif en Suisse.",
+    "follow": "Suivez-nous",
+    "socialText": "Nos dernières vidéos, covers et actualités",
+    "navigation": "Navigation",
+    "rights": "Tous droits réservés."
+  },
+  "jsonld": {
+    "description": "Groupe de danse K-POP basé à Genève. Vainqueur du concours suisse, reprises de chorégraphies et shows pour événements en Suisse et France."
+  },
+  "aria": {
+    "headerDesktop": "Menu principal",
+    "headerMobile": "Menu mobile",
+    "footerNav": "Liens de pied de page"
+  },
+  "common": {
+    "skipToMain": "Aller au contenu principal"
+  }
+}
