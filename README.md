@@ -1,6 +1,6 @@
 # inSYNK - Site officiel
 
-Ce dépôt héberge le code source du site vitrine du crew **inSYNK**. Une application moderne, performante et accessible, conçue pour offrir une expérience utilisateur fluide tout en garantissant une maintenabilité optimale.
+Ce dépôt héberge le code source du site vitrine du crew [**inSYNK**](https://insynk.ch/fr). Une application moderne, performante et accessible, conçue pour offrir une expérience utilisateur fluide tout en garantissant une maintenabilité optimale.
 
 L'application est construite sur **React 19** et **TypeScript 5.9**, propulsée par **Vite 7** et exportée statiquement via `vite-react-ssg` pour un rendu ultra-rapide et un SEO optimisé.
 
